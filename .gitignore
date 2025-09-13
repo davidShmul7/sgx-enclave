@@ -1,0 +1,10 @@
+# Build artifacts
+*.o
+*.so
+*.signed.so
+app
+Enclave_t.*
+Enclave_u.*
+
+# Keys
+Enclave_private.pem
